@@ -2,6 +2,10 @@
 
 Thanks for checking out my profile, I am a passionate software engineer who enjoys getting things done. I maintain a few opensource repositories here on Github in my freetime and I do contribute to other opensource projects from time to time, I enjoy mentoring junior devs and those getting started in their software development carrier, feel free to reach out.
 
+- I actively contribute to these projects and others:
+    - [christinsong.app](https://github.com/Faith-UnFeigned/cis-web?tab=readme-ov-file)
+    - [unfeignedbible.app](https://www.unfeignedbible.app/)
+  
 - In my past life I worked at:
     - [Bongohive](https://github.com/bongohive) as a contractor for the [e-Granary Digital Library](https://widernet-egranary.org) project 
     - [Hackersguild](https://github.com/hackersguild) as a software engineer, later to senior and Javascript bootcamp instructor
