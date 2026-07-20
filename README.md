@@ -5,6 +5,7 @@ Thanks for checking out my profile, I am a passionate software engineer who enjo
 - I actively contribute to these projects and others:
     - [christinsong.app](https://github.com/Faith-UnFeigned/cis-web?tab=readme-ov-file)
     - [unfeignedbible.app](https://www.unfeignedbible.app/)
+    - [sparkednext.app](https://github.com/SparkEdUAB/sparked-next)
   
 - In my past life I worked at:
     - [Bongohive](https://github.com/bongohive) as a contractor for the [e-Granary Digital Library](https://widernet-egranary.org) project 
