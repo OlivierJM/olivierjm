@@ -3,9 +3,13 @@
 Thanks for checking out my profile, I am a passionate software engineer who enjoys getting things done. I maintain a few opensource repositories here on Github in my freetime and I do contribute to other opensource projects from time to time, I enjoy mentoring junior devs and those getting started in their software development carrier, feel free to reach out.
 
 - I actively contribute to these projects and others:
-    - [christinsong.app](https://github.com/Faith-UnFeigned/cis-web?tab=readme-ov-file)
-    - [unfeignedbible.app](https://www.unfeignedbible.app/)
+
     - [sparkednext.app](https://github.com/SparkEdUAB/sparked-next)
+    - [Ask Zambia](https://ask-zambia-fe.pages.dev/)
+    - [Tulia](https://tulia.up.railway.app/)
+    - [sekela.app](https://sekela.app/)
+    - [christinsong.app](https://github.com/Faith-UnFeigned/cis-web)
+    - [unfeignedbible.app](https://www.unfeignedbible.app/)
   
 - In my past life I worked at:
     - [Bongohive](https://github.com/bongohive) as a contractor for the [e-Granary Digital Library](https://widernet-egranary.org) project 
