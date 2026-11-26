@@ -4,10 +4,10 @@ Thanks for checking out my profile, I am a passionate software engineer who enjo
 
 - I actively contribute to these projects and others:
 
-    - [sparkednext.app](https://github.com/SparkEdUAB/sparked-next)
-    - [Ask Zambia](https://ask-zambia-fe.pages.dev/)
     - [Tulia](https://tulia.up.railway.app/)
+    - [AskZambia](https://ask-zambia-fe.pages.dev/)
     - [sekela.app](https://sekela.app/)
+    - [sparkednext.app](https://github.com/SparkEdUAB/sparked-next)
     - [christinsong.app](https://github.com/Faith-UnFeigned/cis-web)
     - [unfeignedbible.app](https://www.unfeignedbible.app/)
   
