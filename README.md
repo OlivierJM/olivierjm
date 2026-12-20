@@ -4,7 +4,7 @@ Thanks for checking out my profile, I am a passionate software engineer who enjo
 
 - I actively contribute to these projects and others:
 
-    - [Tulia](https://tulia.up.railway.app/)
+    - [Tulia](https://github.com/OlivierJM/tulia)
     - [sekela.app](https://sekela.app/)
     - [AskZambia](https://ask-zambia-fe.pages.dev/)
     - [AskZambiaBot](t.me/AskZambiaBot)
