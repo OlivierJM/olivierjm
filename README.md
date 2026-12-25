@@ -7,7 +7,7 @@ Thanks for checking out my profile, I am a passionate software engineer who enjo
     - [Tulia](https://github.com/OlivierJM/tulia)
     - [sekela.app](https://sekela.app/)
     - [AskZambia](https://ask-zambia-fe.pages.dev/)
-    - [AskZambiaBot](t.me/AskZambiaBot)
+    - [AskZambiaBot](https://t.me/AskZambiaBot)
     - [sparkednext.app](https://github.com/SparkEdUAB/sparked-next)
     - [christinsong.app](https://github.com/Faith-UnFeigned/cis-web)
     - [unfeignedbible.app](https://www.unfeignedbible.app/)
